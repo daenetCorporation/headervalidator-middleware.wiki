@@ -1,5 +1,5 @@
 # What is Header Validator
-......
+Header Validator validates the header in Hypertext Transfer Protocol
 # How to add Nugetpackage to the solution
 Clone the project in the visual studio and then add the nuget package to the solution.
 Build the solution and open the prompt window by navigating to your solution, then type the following command
